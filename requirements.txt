@@ -1,0 +1,11 @@
+streamlit
+pandas
+joblib
+scikit-learn==1.6.1
+numpy
+xgboost
+kagglehub
+pyarrow
+matplotlib
+seaborn
+imbalanced-learn
